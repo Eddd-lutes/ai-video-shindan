@@ -1,0 +1,79 @@
+[
+  {
+    "id": "veo",
+    "name": "Veo",
+    "tagline": "高品質な映像感と自然なカメラワーク",
+    "bestFor": ["ブランド動画", "YouTube素材", "高単価案件"],
+    "strengths": ["映像の品位が出やすい", "自然な動きに強い", "説明しやすい成果物を作りやすい"],
+    "watchouts": ["低予算の大量検証には重い", "細かな編集は別工程が必要"],
+    "suggestedPlan": "必要な月だけ上位枠を使い、案件前後で解約判断",
+    "monthlyCostHint": "中〜高予算向け",
+    "color": "#8CFFD2"
+  },
+  {
+    "id": "kling",
+    "name": "Kling",
+    "tagline": "短尺SNSの検証スピードとコスト感",
+    "bestFor": ["TikTok", "Instagram Reels", "短尺広告"],
+    "strengths": ["少額で試しやすい", "動きのある短尺を作りやすい", "量産検証に向く"],
+    "watchouts": ["案件納品では品質基準を事前に確認", "日本語UIや契約条件の変化に注意"],
+    "suggestedPlan": "まず短尺の当たりパターン探索に限定",
+    "monthlyCostHint": "低〜中予算向け",
+    "color": "#FFCF70"
+  },
+  {
+    "id": "runway",
+    "name": "Runway",
+    "tagline": "生成から編集までの商用ワークフロー",
+    "bestFor": ["案件", "広告", "編集込みの納品"],
+    "strengths": ["編集導線が強い", "チームに説明しやすい", "素材管理しやすい"],
+    "watchouts": ["単発生成だけだと割高に感じる場合がある", "機能を使い切る前提で契約したい"],
+    "suggestedPlan": "案件月だけ契約し、素材編集まで含めて回収",
+    "monthlyCostHint": "中予算以上向け",
+    "color": "#D7B8FF"
+  },
+  {
+    "id": "sora",
+    "name": "Sora",
+    "tagline": "企画力と演出設計がある人向けの本命候補",
+    "bestFor": ["世界観動画", "コンセプト映像", "検証と研究"],
+    "strengths": ["シーン理解に期待できる", "企画の表現幅が広い", "複雑なプロンプト設計に向く"],
+    "watchouts": ["利用条件や提供範囲の確認が必要", "制作速度より構想品質が重要"],
+    "suggestedPlan": "複雑な企画の検証用として使い、日常量産は別ツール併用",
+    "monthlyCostHint": "中〜高予算向け",
+    "color": "#9AD0FF"
+  },
+  {
+    "id": "pika",
+    "name": "Pika",
+    "tagline": "ライトな演出とSNS素材の素早い試作",
+    "bestFor": ["趣味", "SNS検証", "軽い広告素材"],
+    "strengths": ["操作が軽い", "演出の試作が速い", "初心者が始めやすい"],
+    "watchouts": ["高単価案件では品質確認が必要", "長尺の一貫性は別途管理"],
+    "suggestedPlan": "無料枠や低額枠で試し、伸びた企画だけ上位ツールへ",
+    "monthlyCostHint": "低予算向け",
+    "color": "#FF9AAF"
+  },
+  {
+    "id": "haiper",
+    "name": "Haiper",
+    "tagline": "アイデア検証とラフな動画素材の高速化",
+    "bestFor": ["趣味", "企画検証", "低予算の試作"],
+    "strengths": ["気軽に試せる", "ラフ案を作りやすい", "探索フェーズに合う"],
+    "watchouts": ["商用納品前の品質チェックが必須", "最終仕上げには他ツール併用が安全"],
+    "suggestedPlan": "企画を広げるための試作用として使う",
+    "monthlyCostHint": "低予算向け",
+    "color": "#B8F0FF"
+  },
+  {
+    "id": "luma",
+    "name": "Luma",
+    "tagline": "実写感と3D的な視点表現の探索",
+    "bestFor": ["商品演出", "空間表現", "シネマティック素材"],
+    "strengths": ["奥行きのある画作りに向く", "商品・空間の見せ方が強い", "映像素材の幅を出せる"],
+    "watchouts": ["狙い通りの一貫性には試行回数が必要", "契約前に必要尺を決めたい"],
+    "suggestedPlan": "商品・空間演出の候補として必要時だけ使う",
+    "monthlyCostHint": "低〜中予算向け",
+    "color": "#C4FF8C"
+  }
+]

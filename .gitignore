@@ -1,0 +1,15 @@
+.next
+node_modules
+out
+dist
+.env
+.env*.local
+*.tsbuildinfo
+vercel.json
+
+# local caches / scratch (do not commit)
+.npm-cache
+outputs
+work
+.codex
+.agents

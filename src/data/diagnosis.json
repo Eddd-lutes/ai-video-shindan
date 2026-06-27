@@ -1,0 +1,59 @@
+{
+  "questions": [
+    {
+      "id": "budget",
+      "label": "月予算",
+      "type": "single",
+      "options": [
+        { "label": "0〜3,000円", "value": "micro", "budgetCap": 3000 },
+        { "label": "3,000〜8,000円", "value": "starter", "budgetCap": 8000 },
+        { "label": "8,000〜20,000円", "value": "growth", "budgetCap": 20000 },
+        { "label": "20,000円以上", "value": "pro", "budgetCap": 50000 }
+      ]
+    },
+    {
+      "id": "volume",
+      "label": "月に作る本数",
+      "type": "single",
+      "options": [
+        { "label": "1〜5本", "value": "few", "multiplier": 1 },
+        { "label": "6〜20本", "value": "steady", "multiplier": 1.4 },
+        { "label": "21〜50本", "value": "many", "multiplier": 1.8 },
+        { "label": "50本以上", "value": "factory", "multiplier": 2.3 }
+      ]
+    },
+    {
+      "id": "platforms",
+      "label": "主な投稿先",
+      "type": "multi",
+      "options": [
+        { "label": "TikTok / Reels", "value": "tiktok", "weight": { "veo": 1, "kling": 5, "runway": 2, "sora": 2, "pika": 4, "haiper": 3, "luma": 2 } },
+        { "label": "YouTube", "value": "youtube", "weight": { "veo": 5, "kling": 2, "runway": 4, "sora": 4, "pika": 2, "haiper": 1, "luma": 3 } },
+        { "label": "広告 / LP", "value": "ads", "weight": { "veo": 4, "kling": 3, "runway": 5, "sora": 4, "pika": 2, "haiper": 1, "luma": 4 } },
+        { "label": "提案資料", "value": "proposal", "weight": { "veo": 4, "kling": 2, "runway": 5, "sora": 3, "pika": 1, "haiper": 1, "luma": 3 } }
+      ]
+    },
+    {
+      "id": "purpose",
+      "label": "目的",
+      "type": "multi",
+      "options": [
+        { "label": "案件で使う", "value": "client", "weight": { "veo": 5, "kling": 2, "runway": 5, "sora": 4, "pika": 1, "haiper": 1, "luma": 4 } },
+        { "label": "趣味で遊ぶ", "value": "hobby", "weight": { "veo": 1, "kling": 4, "runway": 1, "sora": 2, "pika": 5, "haiper": 4, "luma": 2 } },
+        { "label": "SNSを伸ばす", "value": "growth", "weight": { "veo": 2, "kling": 5, "runway": 3, "sora": 2, "pika": 4, "haiper": 3, "luma": 2 } },
+        { "label": "YouTube素材", "value": "assets", "weight": { "veo": 5, "kling": 2, "runway": 4, "sora": 4, "pika": 2, "haiper": 1, "luma": 3 } }
+      ]
+    },
+    {
+      "id": "priority",
+      "label": "いちばん大事なこと",
+      "type": "multi",
+      "options": [
+        { "label": "月額を抑える", "value": "cost", "weight": { "veo": 0, "kling": 5, "runway": 1, "sora": 1, "pika": 5, "haiper": 4, "luma": 3 } },
+        { "label": "画質を優先", "value": "quality", "weight": { "veo": 5, "kling": 3, "runway": 4, "sora": 5, "pika": 2, "haiper": 1, "luma": 4 } },
+        { "label": "失敗を減らす", "value": "stability", "weight": { "veo": 4, "kling": 2, "runway": 5, "sora": 3, "pika": 2, "haiper": 1, "luma": 3 } },
+        { "label": "生成を速く回す", "value": "speed", "weight": { "veo": 2, "kling": 5, "runway": 3, "sora": 2, "pika": 4, "haiper": 4, "luma": 3 } }
+      ]
+    }
+  ]
+}

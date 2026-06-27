@@ -1,0 +1,18 @@
+{
+  "name": "AI動画生成ツール診断",
+  "short_name": "AI動画診断",
+  "description": "月予算、制作本数、用途から、ムダ課金せず今月使うAI動画生成ツールを選ぶ診断アプリ。",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#050506",
+  "theme_color": "#050506",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
