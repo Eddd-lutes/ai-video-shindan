@@ -1,6 +1,6 @@
 export const siteConfig = {
-  name: "AI動画生成ツール診断",
-  shortName: "AI動画診断",
+  name: "Rariru AI 診断",
+  shortName: "Rariru AI診断",
   description:
     "月予算、制作本数、投稿先、用途から、ムダ課金せず今月使うAI動画生成ツールを選ぶ診断アプリ。",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://your-domain.example",

@@ -24,7 +24,7 @@ export function SidebarNav() {
             <Boxes className="h-5 w-5 text-accent" />
           </div>
           <div className="min-w-0">
-            <p className="truncate text-sm font-semibold text-white">AI動画ツール診断</p>
+            <p className="truncate text-sm font-semibold text-white">Rariru AI 診断</p>
             <p className="truncate text-xs text-muted-foreground">ムダ課金防止</p>
           </div>
         </Link>
